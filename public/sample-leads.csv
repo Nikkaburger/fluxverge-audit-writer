@@ -1,0 +1,7 @@
+Name,Email,Website URL,Location,Company Name,Industry
+Mike Alvarez,mike@lonestarroofing.example,http://localhost:3000/demo-sites/lone-star-roofing,"Houston, TX",Lone Star Roofing Co.,Roofing
+Anita Patel,frontdesk@brightsmile.example,http://localhost:3000/demo-sites/bright-smile-dental,"Miami, FL",Bright Smile Dental,Dentist
+,hello@harborremodel.example,http://localhost:3000/demo-sites/harbor-kitchen-remodeling,"Tampa, FL",Harbor Kitchen & Bath Remodeling,Remodeling
+Rosa Lindqvist,rosa@oldtownbakery.example,http://localhost:3000/demo-sites/old-town-bakery,"Austin, TX",Old Town Bakery,Bakery
+Dan Brooks,dan@blockedplumbing.example,http://localhost:3000/demo-sites/blocked-plumbing,"Phoenix, AZ",Blocked Plumbing,Plumbing
+Bad Row,not-an-email,http://localhost:3000/demo-sites/lone-star-roofing,"Houston, TX",Duplicate Site Test,Roofing
